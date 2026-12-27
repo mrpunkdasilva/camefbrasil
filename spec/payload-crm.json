@@ -1,0 +1,62 @@
+{
+  "nome": "Camef Brasil - Câmara de Mediação e Arbitragem",
+  "endereco": "Rua 21 de Março, 220 - CFB 2A, Francisco Morato - SP, 07901-040",
+  "telefone": "+55 11 99595-2815",
+  "site": "",
+  "email": "",
+  "avaliacao": null,
+  "categoria": "mediação e arbitragem",
+  "fonte": "curadoria-4p",
+  "status": "novo",
+  "tags": [
+    "sem-site",
+    "prioridade-p2",
+    "nurture",
+    "curadoria-2026-12",
+    "r26-w52-francisco-morato-juridico"
+  ],
+  "valorEstimado": 2200,
+  "score": 32,
+  "grade": "D",
+  "scoreBreakdown": {
+    "industryMatch": 10,
+    "companySize": 5,
+    "roleFit": 0,
+    "seniority": 0,
+    "dealSize": 12,
+    "hasWebsite": 0,
+    "hasPhone": 5
+  },
+  "notas": [
+    {
+      "texto": "Curadoria 4P concluída e atualizada com banner/logo do Instagram em 2026-12-26. Veredito NURTURE / Matriz 4/6 (P2: sem-site +3, WhatsApp válido +1). Empresa aberta em 22/07/2025 (CNPJ 61.866.327/0001-35, CNAE 6911-7/02). WhatsApp oficial (11) 99595-2815; fixo (11) 4934-0040; horário seg-sex 09h-17h. Sem site próprio localizado; decisor a confirmar. Atenção: score não ordena fila (decisão 003).",
+      "criadoEm": "2026-12-26T16:45:00.000Z",
+      "autor": "curadoria-4p-lead"
+    }
+  ],
+  "followUps": [
+    {
+      "titulo": "Toque D0 no WhatsApp (11) 99595-2815 — confirmar decisor e áreas de atuação",
+      "data": "2026-12-28",
+      "status": "pendente",
+      "criadoEm": "2026-12-26T16:45:00.000Z"
+    }
+  ],
+  "camposCustomizados": {
+    "cnpj": "61.866.327/0001-35",
+    "dataAbertura": "2025-07-22",
+    "cnaePrincipal": "6911-7/02",
+    "prioridade": "P2",
+    "matrizPontos": 4,
+    "veredito": "NURTURE",
+    "telefoneFixo": "+55 11 4934-0040",
+    "whatsapp": "+55 11 99595-2815",
+    "horarioFuncionamento": "Segunda a sexta-feira, das 09h às 17h",
+    "produtoRecomendado": "Site institucional de credibilidade + SEO local + triagem LGPD para WhatsApp",
+    "ticketFaixa": "R$ 1.500–3.500",
+    "decisor": "a confirmar",
+    "confiancaGeral": "alta",
+    "fontes": "Serasa Experian (2026-12-26); CNPJa (2026-12-26); IBGE Censo 2022 (2026-12-26); busca web pública (2026-12-26); banner e logo oficial do Instagram enviados pelo usuário (2026-12-26)",
+    "spec": "projects/camefbrasil/spec/4p-software.md"
+  }
+}
