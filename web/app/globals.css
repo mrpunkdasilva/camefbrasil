@@ -1,0 +1,25 @@
+@import "@opalacorp/ametista/styles.css";
+@import "tailwindcss";
+
+/* Camef Brasil official logo palette tokens (synced to portaled layers by AmetistaProvider v0.1.2) */
+:root {
+  --am-color-background: #ffffff;
+  --am-color-surface: #ffffff;
+  --am-color-surface-muted: #faf8f5;
+  --am-color-foreground: #140e08;
+  --am-color-muted: #5c5043;
+  --am-color-border: #e6dfd5;
+  --am-color-primary: #a6783d;
+  --am-color-primary-hover: #8c622e;
+  --am-color-primary-active: #734f24;
+  --am-color-primary-fg: #ffffff;
+  --am-color-secondary: #1c130b;
+  --am-color-secondary-hover: #2d1f13;
+  --am-color-secondary-fg: #ffffff;
+  --am-color-focus: #a6783d;
+  --am-color-backdrop: rgb(20 14 8 / 60%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
