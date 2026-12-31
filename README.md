@@ -1,6 +1,6 @@
-# Camef Brasil — Mediation & Arbitration Platform
+# Mediation & Arbitration Platform
 
-Institutional website and triage flow for **CAMEF BRASIL - CAMARA DE MEDIACAO E ARBITRAGEM LTDA** (`CNPJ 61.866.327/0001-35`).
+Institutional website and triage flow for extrajudicial dispute resolution (mediation, conciliation, and arbitration).
 
 ## Repository structure
 
