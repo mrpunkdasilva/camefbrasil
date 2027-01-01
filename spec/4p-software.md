@@ -1,7 +1,7 @@
 # 4P (Engenharia de Software) — Camef Brasil
 
 > **Documento:** Spec de Produto Digital · **Projeto:** Presença Institucional & Triagem — Camef Brasil
-> **Ticket oficial de referência:** `R$ 500–6.000` (`docs/opala/decisoes/002-ticket-500-6000.md`)
+> **Ticket oficial de referência:** `R$ 500–6.000` (`docs/Writerside/topics/decisoes/002-ticket-500-6000.md`)
 > **Nota:** itens `[hipótese]` e `[a confirmar]` devem ser validados na call de diagnóstico antes do contrato.
 
 ---

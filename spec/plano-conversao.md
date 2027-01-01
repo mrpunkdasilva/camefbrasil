@@ -8,7 +8,7 @@
 
 | Campo | Valor |
 |---|---|
-| Aderência ao ICP | Média (serviço local especializado/institucional, fora do varejo tradicional; em revisão em `docs/opala/decisoes/004-icp-revisao-pendente.md`) |
+| Aderência ao ICP | Média (serviço local especializado/institucional, fora do varejo tradicional; em revisão em `docs/Writerside/topics/decisoes/004-icp-revisao-pendente.md`) |
 | Prioridade (Matriz 0–6) | **4/6 — `P2`** (sem site próprio `+3`; WhatsApp válido `(11) 99595-2815` `+1`; avaliações públicas não confirmadas `+0`) |
 | Necessidade digital | `sem-site` (domínio próprio não localizado em busca pública) |
 | Decisor provável | `[a confirmar]` (sócio-administrador / direção da câmara) |
@@ -18,7 +18,7 @@
 | Veredito | **`NURTURE`** (pronto para abordagem consultiva **D0 via WhatsApp `(11) 99595-2815`** para confirmar decisor, áreas de atuação e orçamento antes de enviar proposta fechada) |
 | Próximo passo | Enviar mensagem D0 no WhatsApp `(11) 99595-2815` (seg–sex, 09h–17h) em até 24h |
 
-> **Nota sobre o score do CRM:** o score (`32/D` estimado por completude/setor) **não ordena fila**. A prioridade segue a **Matriz 0–6** (`4/6 = P2`) conforme `docs/opala/decisoes/003-score-nao-ordena-fila.md`.
+> **Nota sobre o score do CRM:** o score (`32/D` estimado por completude/setor) **não ordena fila**. A prioridade segue a **Matriz 0–6** (`4/6 = P2`) conforme `docs/Writerside/topics/decisoes/003-score-nao-ordena-fila.md`.
 
 ---
 
